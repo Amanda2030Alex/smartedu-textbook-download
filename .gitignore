@@ -1,0 +1,14 @@
+data.json
+*.token.json
+token.json
+*.pdf
+*.mp3
+*.m4a
+*.wav
+__pycache__/
+*.py[cod]
+*.egg-info/
+.DS_Store
+.AppleDouble
+*.tmp
+*.log
